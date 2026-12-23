@@ -31,9 +31,11 @@
     <div><strong>Jury Tech AI</strong> &mdash; Legal Clause &amp; Dispute Analyzer</div>
     <div>Powered by <a href="https://thebuilderprotocol.me" target="_blank">The Builder Protocol</a></div>
   </header>
-  <iframe
-  src="https://hf.space"
-  allow="clipboard-write"
-></iframe>
+  <iframe id="jury-frame" allow="clipboard-write"></iframe>
+  <script>
+    const sub = "afsalahmed-jury-tech";
+    const domain = "hf.space";
+    document.getElementById("jury-frame").src = "https://" + sub + "." + domain;
+  </script>
 </body>
 </html>
